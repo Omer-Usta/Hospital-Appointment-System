@@ -216,3 +216,39 @@ footer hr{
     margin-bottom:30px;
 
 }
+
+.doctors-page{
+    text-align:center;
+    padding:70px 20px;
+}
+
+.doctor-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.doctor-card{
+    width:300px;
+    min-height:400px;
+
+    background-color:white;
+
+    padding:25px;
+
+    border-radius:12px;
+
+    box-shadow:0 0 15px rgba(0,0,0,.15);
+}
+
+.doctor-box{
+    width:220px;
+    height:180px;
+
+    background-color:#f4f4f4;
+
+    margin:0 auto 25px;
+
+    border-radius:10px;
+}
