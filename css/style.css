@@ -252,3 +252,30 @@ footer hr{
 
     border-radius:10px;
 }
+
+.doctors-page{
+    text-align:center;
+    padding:70px 20px;
+}
+
+.doctors-page h2{
+    margin-bottom:40px;
+}
+
+.doctor-card{
+    transition:0.3s;
+}
+
+.doctor-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+.doctor-card .btn{
+    display:inline-block;
+    margin-top:20px;
+}
+
+.doctors-footer{
+    margin-top:50px;
+}
