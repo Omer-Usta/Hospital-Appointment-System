@@ -279,3 +279,60 @@ footer hr{
 .doctors-footer{
     margin-top:50px;
 }
+
+.appointment-card{
+    background-color:white;
+    padding:25px;
+    margin-bottom:25px;
+    border-radius:12px;
+    box-shadow:0 0 15px rgba(0,0,0,.15);
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.register-page{
+    width:400px;
+    margin:70px auto;
+    padding:35px;
+    background-color:white;
+    border-radius:12px;
+    box-shadow:0 0 15px rgba(0,0,0,.15);
+}
+
+.register-page h2{
+    text-align:center;
+    color:#0077b6;
+    margin-bottom:10px;
+}
+
+.register-page > p{
+    text-align:center;
+    color:#555;
+    margin-bottom:30px;
+}
+
+.register-page form{
+    display:flex;
+    flex-direction:column;
+}
+
+.register-page label{
+    margin-bottom:6px;
+    font-weight:bold;
+}
+
+.register-page input{
+    padding:12px;
+    margin-bottom:20px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.register-page .btn{
+    border:none;
+    cursor:pointer;
+    margin-top:10px;
+}
