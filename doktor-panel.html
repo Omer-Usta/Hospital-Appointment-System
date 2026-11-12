@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Doktor Yönetim Paneli</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="doctor-dashboard">
+
+        <!-- SOL MENÜ -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-header">
+                <h2>Hastane Sistemi</h2>
+                <p>Doktor Paneli</p>
+            </div>
+
+            <nav class="sidebar-menu">
+
+                <ul>
+
+                    <li>
+                        <a href="#">🏠 Ana Panel</a>
+                    </li>
+
+                    <li>
+                        <a href="#">📅 Randevularım</a>
+                    </li>
+
+                    <li>
+                        <a href="#">👥 Hastalarım</a>
+                    </li>
+
+                    <li>
+                        <a href="#">📜 Geçmiş Randevular</a>
+                    </li>
+
+                    <li>
+                        <a href="#">👤 Profilim</a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="giris.html">🚪 Çıkış Yap</a>
+            </div>
+
+        </aside>
+
+
+        <!-- SAĞ İÇERİK ALANI -->
+
+        <main class="dashboard-content">
+
+            <!-- ÜST BAŞLIK -->
+
+            <header class="dashboard-header">
+
+                <div>
+                    <h1>Doktor Yönetim Paneli</h1>
+                    <p>Hoş geldiniz, Dr. Ahmet Yılmaz</p>
+                </div>
+
+            </header>
+
+
+            <!-- İSTATİSTİK KARTLARI -->
+
+            <section class="dashboard-stats">
+
+                <div class="stat-card">
+                    <h3>Bugünkü Randevular</h3>
+                    <p>8</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Bekleyen Randevular</h3>
+                    <p>3</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Tamamlanan Randevular</h3>
+                    <p>5</p>
+                </div>
+
+            </section>
+
+
+            <!-- BUGÜNKÜ RANDEVULAR -->
+
+            <section class="dashboard-appointments">
+
+                <h2>Bugünkü Randevular</h2>
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Hasta Adı</th>
+                            <th>Tarih</th>
+                            <th>Saat</th>
+                            <th>Durum</th>
+                            <th>İşlem</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Ömer Usta</td>
+                            <td>12 Kasım 2026</td>
+                            <td>09:00</td>
+                            <td>Bekliyor</td>
+                            <td>
+                                <button type="button">Onayla</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Ayşe Demir</td>
+                            <td>12 Kasım 2026</td>
+                            <td>10:30</td>
+                            <td>Onaylandı</td>
+                            <td>
+                                <button type="button">Görüntüle</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Mehmet Kaya</td>
+                            <td>12 Kasım 2026</td>
+                            <td>11:00</td>
+                            <td>Bekliyor</td>
+                            <td>
+                                <button type="button">Onayla</button>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>

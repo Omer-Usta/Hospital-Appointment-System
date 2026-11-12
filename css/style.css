@@ -37,6 +37,15 @@ nav ul{
     display: flex;
 }
 
+.sidebar-menu ul{
+    list-style:none;
+    margin-top:30px;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    padding-right:50px;
+}
+
 nav li{
     margin-left: 25px;
 }
@@ -335,4 +344,226 @@ footer hr{
     border:none;
     cursor:pointer;
     margin-top:10px;
+}
+
+.register-link{
+    text-align:center;
+    margin-top:20px;
+}
+
+.register-link a{
+    color:#0077b6;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+/* Hasta ve Doktor Giriş Sekmeleri */
+
+.login-tabs{
+    display:flex;
+    gap:10px;
+    margin-bottom:25px;
+    margin-top:25px;
+}
+
+.login-tab{
+    flex:1;
+    padding:15px;
+    border:none;
+    border-radius:8px;
+    background-color:#e0e0e0;
+    color:#333;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.login-tab.active{
+    background-color:#0077b6;
+    color:white;
+}
+
+.login-tab:hover{
+    opacity:0.85;
+}
+
+/* DOKTOR YÖNETİM PANELİ */
+
+.doctor-dashboard{
+    display:flex;
+    min-height:100vh;
+    background-color:#f4f6f9;
+}
+
+.sidebar{
+    width:260px;
+    background-color:#14213d;
+    color:white;
+    display:flex;
+    flex-direction:column;
+    padding:25px 15px;
+}
+.sidebar-header{
+    text-align:center;
+    padding-bottom:30px;
+    border-bottom:1px solid rgba(255,255,255,.2);
+}
+
+.sidebar-header h2{
+    font-size:22px;
+    margin-bottom:8px;
+}
+
+.sidebar-header p{
+    color:#adb5bd;
+    font-size:14px;
+}
+
+.sidebar-menu ul{
+    list-style:none;
+    margin-top:30px;
+}
+
+.sidebar-menu li{
+    margin-bottom:12px;
+}
+
+.sidebar-menu a{
+    display:block;
+    width:100%;
+    color:white;
+    text-decoration:none;
+    padding:15px;
+    border-radius:8px;
+    transition:.3s;
+    font-size:15px;
+    font-weight:bold;
+}
+
+.sidebar-menu a:hover{
+    background-color:#0077b6;
+    padding-left:22px;
+}
+
+.sidebar-footer{
+    margin-top:auto;
+    padding-top:30px;
+}
+
+.sidebar-footer a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    background-color:#d62828;
+    padding:13px;
+    text-align:center;
+    border-radius:8px;
+}
+
+.sidebar-footer a:hover{
+    background-color:#a4161a;
+}
+
+.dashboard-content{
+    flex:1;
+    padding:35px;
+    min-width:0;
+}
+
+.dashboard-header{
+    margin-bottom:35px;
+}
+
+.dashboard-header h1{
+    color:#14213d;
+    font-size:28px;
+    margin-bottom:10px;
+}
+
+.dashboard-header p{
+    color:#666;
+    font-size:16px;
+}
+
+.dashboard-stats{
+    display:flex;
+    gap:25px;
+    margin-bottom:40px;
+    flex-wrap:wrap;
+}
+
+.stat-card{
+    flex:1;
+    min-width:180px;
+    background-color:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 0 12px rgba(0,0,0,.08);
+    border-left:5px solid #0077b6;
+    transition:.3s;
+}
+
+.stat-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+}
+
+.stat-card h3{
+    color:#555;
+    font-size:16px;
+    margin-bottom:20px;
+}
+
+.stat-card p{
+    color:#0077b6;
+    font-size:32px;
+    font-weight:bold;
+}
+
+.dashboard-appointments{
+    background-color:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 0 12px rgba(0,0,0,.08);
+    overflow-x:auto;
+}
+
+.dashboard-appointments h2{
+    color:#14213d;
+    margin-bottom:25px;
+}
+
+.dashboard-appointments table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.dashboard-appointments th,
+.dashboard-appointments td{
+    padding:16px;
+    text-align:left;
+    border-bottom:1px solid #eee;
+}
+
+.dashboard-appointments th{
+    background-color:#14213d;
+    color:white;
+}
+
+.dashboard-appointments tr:hover{
+    background-color:#f4f6f9;
+}
+
+.dashboard-appointments button{
+    background-color:#2a9d8f;
+    color:white;
+    border:none;
+    padding:9px 16px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.dashboard-appointments button:hover{
+    background-color:#21867a;
 }
